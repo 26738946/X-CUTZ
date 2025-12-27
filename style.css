@@ -1,0 +1,342 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+body {
+    background: url("x-cu.jpeg") center/cover no-repeat fixed;
+    color: #222;
+}
+
+
+/* DARK MODE */
+body.dark header {
+    background: 
+      linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+      url("x-cu.jpeg") center/cover no-repeat;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #000;
+    color: #fff;
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+#modeToggle {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* HEADER */
+header {
+    background: 
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("x-cu.jpeg") center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+
+/* SECTIONS */
+section {
+    background: #fff;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+body.dark section {
+    background: #1e1e1e;
+}
+
+/* TITLES */
+section h2 {
+    margin-bottom: 15px;
+}
+
+/* SERVICES & PRICES */
+.services ul,
+#prices ul {
+    list-style: none;
+}
+
+.services li,
+#prices li {
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+body.dark li {
+    border-color: #333;
+}
+
+/* BOOKING FORM */
+.booking form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking input,
+.booking select,
+.booking button {
+    padding: 10px;
+    font-size: 1rem;
+}
+
+.booking button {
+    background: #000;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.booking button:hover {
+    background: #333;
+}
+
+/* GALLERY */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 8px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* TESTIMONIALS */
+#testimonials p {
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+body.dark #testimonials p {
+    background: #333;
+}
+
+/* MAP */
+.map iframe {
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+}
+
+/* WHATSAPP FLOATING BUTTON */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: #fff;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* SCROLL ANIMATION */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* =========================
+   DARK MODE FIX (IMPORTANT)
+========================= */
+
+body.dark .services,
+body.dark .booking,
+body.dark .gallery,
+body.dark .location {
+    background: #1e1e1e;
+    color: #f1f1f1;
+}
+
+/* Text */
+body.dark h1,
+body.dark h2,
+body.dark p,
+body.dark li {
+    color: #f1f1f1;
+}
+
+/* Inputs & Select */
+body.dark input,
+body.dark select {
+    background: #2a2a2a;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+/* Buttons */
+body.dark button {
+    background: #fff;
+    color: #000;
+}
+
+body.dark button:hover {
+    background: #ccc;
+}
+
+/* Footer */
+body.dark footer {
+    background: #1e1e1e;
+    color: #aaa;
+}
+/* =========================
+   LOGO & HEADER STYLING
+========================= */
+
+header {
+    background: #fff;
+    color: #000;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+header .logo {
+    width: 120px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+header .logo:hover {
+    transform: scale(1.05);
+}
+
+.brand-name {
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   DARK MODE FIX FOR LOGO
+========================= */
+
+body.dark header {
+    background: #121212;
+    border-bottom: 1px solid #333;
+}
+
+body.dark header .logo {
+    filter: invert(1);
+}
+
+body.dark .brand-name {
+    color: #fff;
+}
+/* =========================
+   FOOTER CONTACT SECTION
+========================= */
+
+.footer {
+    background: #fff;
+    padding: 25px 15px;
+    text-align: center;
+    border-top: 1px solid #eee;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.footer-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #222;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.footer-link:hover {
+    opacity: 0.7;
+}
+
+.social-icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* Dark Mode */
+body.dark .footer {
+    background: #1e1e1e;
+    border-top: 1px solid #333;
+}
+
+body.dark .footer-link {
+    color: #f1f1f1;
+}
+
+body.dark .social-icon {
+    filter: invert(1);
+}
+
+.footer p {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    color: #777;
+}
+
